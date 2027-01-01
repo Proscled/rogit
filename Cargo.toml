@@ -11,7 +11,7 @@ homepage = "https://proscled.github.io/rogit"
 [dependencies]
 base64 = "0.23.1"
 blake3 = "1.8.7"
-lz4_flex = "0.13.1"
+lz4_flex = "1.0.1"
 rbx_binary = "3.0.1"
 rbx_dom_weak = "4.2.0"
 rbx_reflection = "7.0.0"
@@ -26,7 +26,7 @@ zstd = "0.14.3"
 zip = { version = "9.1.2", default-features = false, features = ["deflate-flate2-zlib-rs"] }
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61.2", features = [
+windows-sys = { version = "0.101.0", features = [
     "Wdk_System_Threading",
     "Win32_Foundation",
     "Win32_Security",
